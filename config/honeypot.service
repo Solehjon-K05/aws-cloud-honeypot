@@ -1,0 +1,20 @@
+[Unit]
+Description=Python HTTP Honeypot
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 -u /opt/honeypot/honeypot.py
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+MemoryMax=128M
+CPUQuota=50%
+RuntimeMaxSec=24h
+Restart=no
+StandardOutput=journal
+StandardError=journal
+LogRateLimitIntervalSec=30s
+LogRateLimitBurst=500

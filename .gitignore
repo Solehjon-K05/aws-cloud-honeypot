@@ -1,0 +1,10 @@
+*.pem
+*.key
+.env
+.env.*
+*.log
+*raw*
+honeypot-logs.txt
+honeypot-final-logs.txt
+__pycache__/
+.venv/
